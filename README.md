@@ -1,10 +1,17 @@
-# Weather App with Next JS, React, Tanstack Query, Shadcn UI, Recharts, Tailwind, Typescript Tutorial 🔥🔥
-## https://youtu.be/BCp_5PoKrvI
+# 🌦️ Weather App
 
-![klimate](https://github.com/user-attachments/assets/03aed8a9-f2e1-4fcf-8628-5d1abd0c678c)
+A modern weather dashboard built using **React, TypeScript, Vite, TailwindCSS, and TanStack Query**.  
+It shows current weather, 5-day forecast, and supports location search.
 
-### Make sure to create a `.env` file with following variables -
+## 🚀 Features
+- 🌍 Detects current location using Geolocation API
+- 🔍 Search weather by city
+- 📊 5-day forecast with temperature, humidity, and wind speed
+- 🌗 Dark/Light mode toggle
+- ❤️ Save favorite cities for quick access
 
-```
-VITE_OPENWEATHER_API_KEY=
-```
+## 🛠️ Tech Stack
+- React + TypeScript + Vite
+- TailwindCSS + Radix UI
+- TanStack Query
+- OpenWeather API
